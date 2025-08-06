@@ -7,35 +7,35 @@
 @layer base {
   /* Định nghĩa các biến CSS cho theme SÁNG (mặc định) */
   :root {
-    --background: 0 0% 100%; /* Trắng */
-    --foreground: 222.2 84% 4.9%; /* Gần như đen (xám xanh đậm) - màu chữ chính */
+    --background: 0 0% 100%; /* Tráº¯ng */
+    --foreground: 222.2 84% 4.9%; /* Gáº§n nhÆ° Ä‘en (xÃ¡m xanh Ä‘áº­m) - mÃ u chá»¯ chÃ­nh */
 
-    --card: 0 0% 100%; /* Nền card, giống background để card nổi bật bằng shadow/border */
-    --card-foreground: 222.2 84% 4.9%; /* Chữ trên card, giống foreground */
+    --card: 0 0% 100%; /* Ná»n card, giá»‘ng background Ä‘á»ƒ card ná»•i báº­t báº±ng shadow/border */
+    --card-foreground: 222.2 84% 4.9%; /* Chá»¯ trÃªn card, giá»‘ng foreground */
 
-    --popover: 0 0% 100%; /* Nền popover */
-    --popover-foreground: 222.2 84% 4.9%; /* Chữ trên popover */
+    --popover: 0, 0%, 15%; /* Ná»n popover */
+    --popover-foreground: 222.2 84% 4.9%; /* Chá»¯ trÃªn popover */
 
-    --primary: 142 76% 36%; /* Màu chủ đạo: Xanh dương (blue-600) */
-    --primary-foreground: 0 0% 100%; /* Chữ trên màu chủ đạo: Trắng */
+    --primary: 180 60% 45%    ; /*Máº§u nÃ y lÃ  máº§u chá»§ Ä‘áº¡o cá»§a WEB  */
+    --primary-foreground: 0 0% 100%; /* Chá»¯ trÃªn mÃ u chá»§ Ä‘áº¡o: Tráº¯ng */
 
-    --secondary: 210 40% 96.1%; /* Màu phụ: Xám rất nhạt (cho các section xen kẽ) */
-    --secondary-foreground: 215.4 16.3% 46.9%; /* Chữ trên màu phụ: Xám đậm */
+    --secondary: 210 40% 96.1%; /* MÃ u phá»¥: XÃ¡m ráº¥t nháº¡t (cho cÃ¡c section xen káº½) */
+    --secondary-foreground: 215.4 16.3% 46.9%; /* Chá»¯ trÃªn mÃ u phá»¥: XÃ¡m Ä‘áº­m */
 
-    --muted: 210 40% 96.1%; /* Màu nền cho các phần tử "muted" */
-    --muted-foreground: 215.4 16.3% 46.9%; /* Màu chữ cho các phần tử "muted" */
+    --muted: 210 40% 96.1%; /* MÃ u ná»n cho cÃ¡c pháº§n tá»­ "muted" */
+    --muted-foreground: 215.4 16.3% 46.9%; /* MÃ u chá»¯ cho cÃ¡c pháº§n tá»­ "muted" */
 
-    --accent: 150 60% 88%; /* Màu nhấn: Xám nhạt (thường dùng cho hover/focus) */
-    --accent-foreground: 222.2 47.4% 11.2%; /* Chữ trên màu nhấn */
+    --accent: 210 40% 96.1%; /* MÃ u nháº¥n: XÃ¡m nháº¡t (thÆ°á»ng dÃ¹ng cho hover/focus) */
+    --accent-foreground: 222.2 47.4% 11.2%; /* Chá»¯ trÃªn mÃ u nháº¥n */
 
-    --destructive: 0 84.2% 60.2%; /* Màu cảnh báo/lỗi: Đỏ */
-    --destructive-foreground: 210 40% 98%; /* Chữ trên màu cảnh báo */
+    --destructive: 0 84.2% 60.2%; /* MÃ u cáº£nh bÃ¡o/lá»—i: Äá» */
+    --destructive-foreground: 210 40% 98%; /* Chá»¯ trÃªn mÃ u cáº£nh bÃ¡o */
 
-    --border: 214.3 31.8% 91.4%; /* Màu viền */
-    --input: 214.3 31.8% 91.4%; /* Màu nền input */
-    --ring: 221.2 83.2% 53.1%; /* Màu viền khi focus */
+    --border: 214.3 31.8% 91.4%; /* MÃ u viá»n */
+    --input: 214.3 31.8% 91.4%; /* MÃ u ná»n input */
+    --ring: 221.2 83.2% 53.1%; /* MÃ u viá»n khi focus */
 
-    --radius: 0.5rem; /* Border radius mặc định */
+    --radius: 0.5rem; /* Border radius máº·c Ä‘á»‹nh */
   }
 
   /* Định nghĩa các biến CSS cho theme TỐI */
